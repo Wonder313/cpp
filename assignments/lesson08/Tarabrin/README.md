@@ -44,6 +44,9 @@ curl http://127.0.0.1:9931/health
 
 ## 4. Сборка проекта
 
+Перед запуском скопировать содержмое config.example.json в config.json
+
+
 Из корня проекта (`Project`):
 
 ```bash
